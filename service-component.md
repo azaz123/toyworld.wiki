@@ -22,10 +22,20 @@ nio框架和协议层传递数据
 
 
 public class serviceparams {
+
+
 	  public clientsession session;
+
+
 	  public Object bindObj;
+
+
 	  public byte[] out;
+
+
 }
+
+
 
 
 session:内部有接收数据（getreaddata），发送数据（write）的函数
