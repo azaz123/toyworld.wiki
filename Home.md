@@ -8,5 +8,5 @@
 
 3 全面实践java8 lamda编程和流式编程（覆盖代码80%）
 
-4 组件market,框架组件暂时不放在Market里面，业务层面以组件的形式放在market里面
+4 组件market,业务层面以组件的形式放在market里面
 
