@@ -88,13 +88,29 @@ marketcomconf.yml文件范例
 
 
 modulerootpath: pathvalue
+
+
 protocolmodules: 
+
+
     - minihttp: org.toyworld.protocol.http.minihttp
+
+
     - liner: org.toyworld.protocol.line.liner
+
+
 handlemodules: 
+
+
     - minihttphandle: org.toyworld.testhandle.testhandle
+
+
     - sthttphandle: org.toyworld.st.handle.myhandleonhttp
+
+
     - srawdatahandle: org.toyworld.st.handle.myhandleonrawdata
+
+
 
 
 
